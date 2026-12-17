@@ -1,5 +1,8 @@
 # stepsecurity-mcp
 
+> [!IMPORTANT]
+> **This MCP server is archived.** Please use the [OAuth-enabled StepSecurity MCP server](https://docs.stepsecurity.io/administration/admin-console/integrations/stepsecurity-mcp-server) instead.
+
 Model Context Protocol (MCP) server for the [StepSecurity](https://www.stepsecurity.io) platform. Exposes a curated set of StepSecurity APIs as LLM-callable tools so you can investigate supply-chain and CI/CD security issues in plain English from Claude Desktop, Claude Code, Cursor, or any other MCP client.
 
 ## Requirements
